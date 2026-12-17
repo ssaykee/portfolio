@@ -1,0 +1,127 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta name="description" content="Саид Хасавов — графический и UI/UX-дизайнер. Сайты и приложения, айдентика, упаковка и печатные издания."><meta name="theme-color" content="#193bfa"><link rel="icon" href="icon.svg"><title>Саид Хасавов — Портфолио</title>
+<style>
+@font-face{font-family:I;src:url(Inter-Regular.ttf)}@font-face{font-family:I;src:url(Inter-Bold.ttf);font-weight:bold}
+*{box-sizing:border-box}body{margin:0;background:#f6f5f1;color:#171714;font:16px I,Arial;--blue:#193aff}header,footer,.row{margin:auto 4vw;display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid #bbb}button,a{color:inherit;font:inherit;background:none;border:0;text-decoration:none;cursor:pointer}button{border:1px solid #bbb;padding:10px 18px;border-radius:32px}button:hover,.on{background:var(--blue);color:white;border-color:transparent}a:hover{color:var(--blue)}header b{font-size:23px;letter-spacing:-.08em}i{color:var(--blue);font-style:normal}h1{text-align:center;font-size:11.6vw;line-height:1;letter-spacing:-.09em;margin:2vw 0 1vw;padding-right:.07em}.row{border:0;padding:0;gap:12px}.row span{margin-left:auto}#deck{position:relative;height:34vw;overflow:hidden;touch-action:pan-y}.card{position:absolute;width:40vw;aspect-ratio:1.75;left:30vw;top:3.2vw;padding:0;overflow:hidden;border:0;border-radius:1vw;box-shadow:0 12px 30px #0003;transition:transform .65s cubic-bezier(.2,.8,.2,1);transform:translate(calc(var(--d)*72%),calc(var(--a)*17%)) rotate(calc(var(--d)*9deg));z-index:calc(10 - var(--a));background:#171714}.card img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.card:last-child img{object-position:center 37%}
+@media(hover:hover){.card:hover{transform:translate(calc(var(--d)*72%),calc(var(--a)*12%)) scale(1.055);z-index:15}}
+#deck.grid{height:auto;display:grid;grid-template-columns:1fr 1fr;padding:4vw;gap:3vw}.grid .card{position:static;width:100%;box-shadow:none;transform:none}.grid .card:hover{transform:scale(1.02)}#bar{margin-top:-5vw;position:relative;z-index:16;justify-content:center;pointer-events:none}#bar button{pointer-events:auto;background:#171714;color:white}#bar b{text-align:center;min-width:22vw}#bar small{display:block;font-weight:400;margin-top:5px}#about{margin-top:7vw;padding:5vw 4vw;background:#171714;color:white;display:grid;grid-template-columns:1fr 2fr}h2{font-size:clamp(36px,5vw,110px);letter-spacing:-.07em;margin:0}p{margin:0 0 1em;font-size:clamp(20px,2.4vw,60px);letter-spacing:-.04em}dialog{border:none;background:#f6f5f1;max-width:none;max-height:none;width:100%;height:100%;padding:0}dialog[open]{animation:open .4s ease-out}body:has(dialog[open]){overflow:hidden}@keyframes open{from{transform:translateY(12%) scale(.8);opacity:0}}dialog header{position:sticky;top:0;background:#f6f5f1}article{padding:3vw 7vw}article img{display:block;max-width:100%;margin:2vw auto}footer{font-size:13px}
+@media(max-width:700px){body{font-size:13px}header b{font-size:18px}button{padding:9px 12px}h1{font-size:18vw;line-height:.9;margin:10vw 0}.row{gap:4px}#deck{height:80vw}.card{width:76vw;left:12vw;top:11vw;aspect-ratio:1.4;border-radius:12px}#bar{margin-top:0}#bar b{width:57vw}#about{display:block;margin-top:14vw;padding:12vw 5vw}h2{margin-bottom:20px}#deck.grid{grid-template-columns:1fr;padding-block:10vw;gap:6vw}article{padding:8vw 3vw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+h1{font-size:13.6vw;letter-spacing:-.088em;margin:1.6vw 0 1.8vw}header b i{font-style:normal;color:var(--blue)}.card{background:#e2e0da}.card img{object-position:center top}.card:last-child img{object-position:top}.card[data-mode=poster] img,.card[data-mode=phone] img,.card[data-mode=book] img,.card[data-mode=series] img{object-fit:contain;padding:4%;background:#dfded8}.card[data-mode=phone] img{background:#ac91fe}.card[data-mode=poster] img{background:#252526}.card[data-mode=series] img{background:#d9d3c7}.card strong{display:none}.grid .card{position:relative;left:0;top:0;aspect-ratio:1.52;background:transparent;border-radius:0;text-align:left}.grid .card img{height:calc(100% - 38px);border-radius:12px}.grid .card strong{display:flex;justify-content:space-between;color:#171714;margin-top:10px;font-weight:400}.grid .card small{color:#555}#deck.grid{grid-template-columns:repeat(3,1fr);gap:2.5vw 1.6vw}#bar{margin-bottom:4vw}#bar button:hover{background:var(--blue)}.row select{font:inherit;border:0;background:transparent;max-width:35vw}article{max-width:1540px;margin:auto}article p{max-width:890px;font-size:clamp(20px,2.1vw,38px)}article img{width:100%;margin:0;cursor:zoom-in}section.pics{display:grid;align-items:start;gap:12px;grid-template-columns:1fr 1fr}.wide img,.web img,.poster img{grid-column:1/-1}.poster img{max-width:660px}.web img+img{max-width:390px}.phone,.series{grid-template-columns:repeat(3,1fr)!important}.book{gap:3px!important}.book img{box-shadow:0 2px 6px #0001}.pics.more{grid-template-columns:repeat(3,1fr)}details{margin:40px 0}summary{cursor:pointer;padding:20px 0;border-top:1px solid #bbb}#viewer{background:#141414;text-align:center}#viewer button{position:fixed;right:3vw;top:24px;background:white;color:black}#viewer img{width:auto;max-width:100%;cursor:zoom-in}#viewer img.zoom{max-width:none;min-width:100%;cursor:zoom-out}body:has(dialog[open]){overflow:hidden}dialog header{z-index:2}#label{border:none;background:none;color:black}#label:hover{color:var(--blue)}.end{margin:4vw auto;display:block}button:focus-visible{outline:3px solid blue}
+@media(max-width:720px){h1{font-size:18vw;margin:8vw 0}#work{flex-wrap:wrap}#work>div{width:100%;margin-bottom:14px}#deck.grid{grid-template-columns:1fr;gap:23px}.grid .card{aspect-ratio:1.44}.phone,.series,.pics.more{grid-template-columns:1fr 1fr!important}.pics.book{grid-template-columns:1fr;gap:15px!important}#bar button{padding:10px}.row select{max-width:43vw}dialog header b{font-size:16px}.card{aspect-ratio:1.55}#deck:not(.grid){height:74vw}#bar{margin-top:0}.grid .card img{border-radius:9px}}
+#bar #label{background:transparent;color:#151515;min-width:210px;font-size:17px}#bar #label:hover{color:var(--blue)}#bar #label small{font-size:13px}.card[data-mode=wide] img{object-position:center top}.study{border-top:1px solid #555;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:20px;color:#ccc}#about p{max-width:39ch}#about p+p{margin:0;font-size:clamp(18px,1.7vw,32px);max-width:49ch;line-height:1.35;color:#ccc;margin-bottom:0}:root{--ink:#131313;--paper:#f7f6f1}body{--blue:#193bfa;background:var(--paper);color:var(--ink)}.hero{background:var(--blue);color:var(--paper);overflow:hidden}.hero header{border-color:#ffffff52;padding:20px 0;font-size:15px;justify-content:start;gap:3vw}.hero header a:hover{color:white;text-decoration:underline}.hero header a:first-of-type{margin-left:auto}.hero header b{font-size:26px}.star{width:1em;height:1em;display:inline-block;vertical-align:middle;transition:transform .9s}.hero header:hover .star{transform:rotate(90deg)}.small{font-size:13px;letter-spacing:-.02em}.hero header b{display:flex;align-items:center;gap:10px}h1{display:flex;justify-content:space-between;margin:2.1vw 3.8vw 2.5vw 3.1vw;align-items:center;font-size:14.3vw;letter-spacing:-.09em;line-height:1;padding:0}h1 .star{width:.58em;height:.58em;color:#d9ff57;animation:turn 18s linear infinite;margin:.09em 0 0 .11em}@keyframes turn{to{transform:rotate(360deg)}}#work{font-size:15px;gap:6px;position:relative;z-index:20}#work button{padding:9px 19px;border-color:#fff8}#work .on,#work button:hover{background:var(--paper);color:var(--ink)}#work select{color:white;margin-right:18px;cursor:pointer}#work option{color:#111}#deck:not(.grid){height:34vw;margin-top:-1.3vw}#deck:not(.grid) .card{width:42vw;left:29vw;top:3.3vw;box-shadow:0 12px 35px #00115a55;transform:translate(calc(var(--d)*72%),calc(var(--a)*14%)) rotate(calc(var(--d)*9deg));transition:transform .55s cubic-bezier(.22,.75,.22,1),box-shadow .3s}#deck:not(.grid) .card:focus-visible{outline:3px solid #d9ff57}
+@media(hover:hover){#deck:not(.grid) .card:hover{z-index:20;transform:translate(calc(var(--d)*67%),calc(var(--a)*9%)) rotate(calc(var(--d)*3deg)) scale(1.05);box-shadow:0 15px 55px #00136099}}
+#bar{margin:-5vw auto 1.6vw}#bar button:not(#label){background:transparent;border-color:#fff9;border-radius:50%;width:48px;height:48px;font-size:23px;padding:0}#bar button:not(#label):hover{background:white;color:var(--blue)}#bar #label{color:white;min-width:200px;font-size:20px}#bar #label:hover{color:#d9ff57}#bar #label small{color:#e5e9ff}.grid .card strong,.grid .card small{color:white}.grid .card strong{font-size:17px}.grid .card:hover strong{color:#d9ff57}.grid .card:hover{transform:translateY(-5px)}#about{margin:0;background:var(--paper);color:var(--ink);padding:7vw 4vw;grid-template-columns:32% auto;gap:3vw}#about h2{font-size:18px;letter-spacing:-.035em;font-weight:400;display:flex;align-items:center;gap:10px;align-self:start;padding-top:8px}#about h2:before{content:'';width:11px;height:11px;background:var(--blue);border-radius:100%}#about p{font-size:3.45vw;letter-spacing:-.055em;line-height:1.07;text-wrap:balance}#about p+p{font-size:1.55vw;color:#474747;line-height:1.36;letter-spacing:-.026em;max-width:48ch}footer{border-top:1px solid #aaa;border-bottom:none;padding:26px 0}article p{line-height:1.2}dialog header{background:#f6f5f1}
+@media(max-width:750px){.hero header{font-size:13px;padding:16px 0;gap:18px}.small{display:none}.hero header b{font-size:21px}h1{font-size:22.3vw;display:block;position:relative;line-height:.92;margin:8vw 4vw;text-align:left}h1 .star{position:absolute;top:0;right:3vw;width:.85em;height:.85em}h1 span{display:block}#work{font-size:13px;gap:4px}#work button{padding:8px 13px}#work select{margin-right:6px}#work>div{font-size:15px;margin-bottom:6vw}#deck:not(.grid){height:72vw;margin:0}#deck:not(.grid) .card{width:76vw;left:12vw;top:10vw;border-radius:12px}#bar{margin:-4vw auto 7vw}#bar #label{font-size:17px;min-width:0;width:54vw}#bar button:not(#label){width:40px;height:40px}#about{padding:10vw 5vw 12vw}#about h2{font-size:15px;margin-bottom:26px}#about p{font-size:7vw;line-height:1.13}#about p+p{font-size:17px}footer{font-size:12px}.grid .card strong{font-size:15px}}
+@media(prefers-reduced-motion:reduce){h1 .star,#deck:not(.grid) .card{transition:none;animation:none}}
+#services{padding:0 4vw 7vw}#services h2{border-top:1px solid #aaa;padding:4vw 0} .service{display:grid;grid-template-columns:6% 44% 50%;align-items:center;padding:2.5vw 0;border-top:1px solid #bbb;line-height:1.45}.service small,.service a{color:var(--blue)}.service h3{margin:0;font:normal 2.45vw I;letter-spacing:-.05em}.service a{justify-self:end}.service a:hover{text-decoration:underline}#contact{padding:6vw 4vw;background:var(--blue);color:white}#contact p{max-width:45ch;font-size:clamp(17px,1.7vw,34px);line-height:1.35;margin:2em 0}#contact a:hover{color:#d9ff57}.cta{display:inline-block;padding:15px 24px;border-radius:60px;background:#d9ff57;color:black}#contact .cta:hover,.cta:hover{background:#111;color:white}article .cta{display:table;margin:2em 0} @media(max-width:760px){.hero header{font-size:11px;gap:12px}.hero header b{font-size:16px;gap:3px}.hero header a[href="#services"]{display:none}.service{display:block;padding:24px 0;font-size:15px}.service small{float:right}.service h3{font-size:26px;margin-bottom:12px}.service a{display:block;margin-top:12px}#services h2{padding:28px 0}#contact{padding:45px 5vw}#contact .cta{padding:14px}#contact h2{font-size:9vw}} #deck:not(.grid) .card{user-select:none;transition:transform .63s cubic-bezier(.2,.82,.16,1),box-shadow .3s}#deck:not(.grid).dragging .card{transition:none;cursor:grabbing;transform:translate(calc(var(--d)*72%),calc(var(--a)*14%)) rotate(calc(var(--d)*9deg))}#deck:not(.grid).dragging{cursor:grabbing}.service>div{max-width:52ch}
+@media(prefers-reduced-motion:reduce){#deck:not(.grid) .card{transition:none}}
+.info,#tools{display:flex;align-items:center;gap:14px}.info{justify-content:space-between;margin:32px 0 20px}.info span{color:#565656}.info button{color:white;background:var(--blue)}.album{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.album.phone,.album.series{grid-template-columns:repeat(3,minmax(0,1fr))}.album.web{grid-template-columns:3fr 1fr}.shot{border:0;border-radius:0;padding:0;display:block;width:100%;background:transparent}.shot img{width:100%;margin:0;display:block;cursor:zoom-in}.shot:hover{background:transparent;outline:2px solid var(--blue)}.shot:only-child{grid-column:1/-1;max-width:1080px;margin:auto}.poster .shot{max-width:680px}#viewer[open]{display:flex;flex-direction:column;overflow:hidden;color:white}#tools{padding:10px 3vw;background:#151515;justify-content:center}#viewer #tools button{position:static;background:#252525;border:1px solid #555;color:white;padding:0;width:42px;height:42px;font-size:23px}#tools button:disabled{opacity:.3}#projectName{margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#position{white-space:nowrap;min-width:65px}#sheet{flex:1;overflow:auto;display:flex;padding:15px;touch-action:pan-y pinch-zoom}#sheet:has(.zoom){touch-action:auto}#viewer #sheet img{display:block;flex:none;margin:auto;max-height:100%;max-width:100%;width:auto;object-fit:contain}#viewer #sheet img.zoom{max-height:none;max-width:none;min-width:100%;height:auto;align-self:flex-start}#viewer #tools button:hover{background:var(--blue)}@media(max-width:700px){.album,.album.web{grid-template-columns:1fr;gap:12px}.album.phone,.album.series{grid-template-columns:repeat(2,minmax(0,1fr))}.info{font-size:12px;gap:5px}.info button{padding:10px}#tools{gap:6px}#tools button{flex:none}#sheet{padding:5px}#viewer #sheet img.zoom{max-width:240vw}}
+.spread{display:flex;width:100%;height:100%;align-items:center;justify-content:center;background:#e4ded2;padding:3%;overflow:hidden;border-radius:12px}.grid .card .spread{height:calc(100% - 38px)}#deck .card .spread img{width:49%;height:100%;object-fit:contain;object-position:center;background:none;padding:0;border-radius:0}.card[data-mode=phone] .spread{gap:3%;background:#c9b8ff}#deck .card[data-mode=phone] .spread img{width:29%;border-radius:0;transform:scale(.88)}#deck .card[data-mode=phone] .spread img:nth-child(2){transform:scale(1.02)}.album.wide .shot:first-child{grid-column:1/-1}</style>
+<main class="hero"><header><b><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"><rect x="-5" y="-49" width="10" height="98" transform="rotate(0.0)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(22.5)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(45.0)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(67.5)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(90.0)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(112.5)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(135.0)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(157.5)" fill="currentColor"/></svg>СХ</b><span class="small">Портфолио / 2026</span><a href="#about">Обо мне ↘</a><a href="#work">Проекты ↓</a><a href="#services">Услуги ↓</a><a href="#contact">Связаться ↗</a></header>
+<h1>Саид <svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"><rect x="-5" y="-49" width="10" height="98" transform="rotate(0.0)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(22.5)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(45.0)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(67.5)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(90.0)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(112.5)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(135.0)" fill="currentColor"/><rect x="-5" y="-49" width="10" height="98" transform="rotate(157.5)" fill="currentColor"/></svg><span>Хасавов</span></h1>
+<div class=row id=work><div>Графический и UX/UI-дизайнер</div><span></span><select aria-label="Направление"><option value="">Все проекты · 19</option></select><button class=on id=fan>Веер</button><button id=grid>Сетка</button></div>
+<div id=deck></div><div class=row id=bar><button aria-label="Назад" onclick="move(-1)">←</button><button aria-live=polite id=label></button><button aria-label="Вперёд" onclick="move(1)">→</button></div>
+</main><section id=about><h2>Обо мне</h2><div><p>Два года работаю дизайнером. Учусь в НИУ ВШЭ на майноре «UX-дизайн». Имею художественное образование.</p><p>Сейчас работаю дизайнером в СКБ МИЭМ. Раньше работал UI/UX-дизайнером в AsperaTech и в стартапе Dot.</p></div></section><section id=services><h2>Услуги</h2><div class=service><small>01</small><h3>Фирменный стиль</h3><div>Логотип, палитра, шрифты и правила их использования. Покажу, как стиль работает на упаковке, вывеске и в соцсетях.</div></div><div class=service><small>02</small><h3>Сайты и приложения</h3><div>Продумаю путь пользователя и соберу интерактивный прототип. Подготовлю в Figma экраны для компьютера и телефона.</div></div><div class=service><small>03</small><h3>Упаковка</h3><div>Разработаю оформление этикетки или коробки. Для линейки продуктов покажу, как отличить один вариант от другого.</div></div><div class=service><small>04</small><h3>Печатные материалы</h3><div>Сверстаю каталог, буклет или серию афиш. Подготовлю файлы по требованиям вашей типографии.</div></div></section><section id=contact><h2>Обсудим проект?</h2><p>Напишите, чем занимается ваш бизнес, что нужно сделать и к какому сроку. Если есть примеры, которые вам нравятся, приложите их к сообщению.</p><a class=cta data-msg="Хочу обсудить проект.">Написать в Telegram ↗</a>　<a href="https://t.me/ssaykee">@ssaykee</a></section><footer>Саид Хасавов © 2026<a href="CREDITS.txt">Фото</a><a href="#">Наверх ↑</a></footer>
+<dialog><header><b id=title></b><button>Закрыть ×</button></header><article></article></dialog>
+<dialog id=viewer aria-label="Просмотр макета"><div id=tools><span id=projectName></span><button aria-label="Предыдущий макет" id=prev>←</button><span id=position aria-live=polite></span><button aria-label="Следующий макет" id=next>→</button><button id=exitView aria-label="Закрыть просмотр">×</button></div><div id=sheet><img alt="Увеличенный макет"></div></dialog><script src=data.js></script><script>const q=s=>document.querySelector(s),deck=q('#deck'),grid=q('#grid'),fan=q('#fan'),bar=q('#bar'),label=q('#label'),filter=q('select'),modal=q('dialog'),viewer=q('#viewer'),article=q('article')
+let list=projects,i=0,cards=[],start,block=false,mode=false,active
+for(let tag of new Set(projects.map(p=>p[1])))filter.add(new Option(tag,tag))
+function render(){
+list=projects.filter(p=>!filter.value||p[1]===filter.value);i=0;deck.replaceChildren()
+cards=list.map((p,j)=>{let b=document.createElement('button');b.className='card';b.dataset.mode=p[3];b.innerHTML='<img draggable=false alt="'+p[0]+'" src="'+p[4][0]+'.webp"><strong>'+p[0]+'<small>'+p[1]+' ↗</small></strong>';if(['План тренировки','OBJEKT'].includes(p[0])){
+const phones=p[3]==='phone',ids=phones?[2437759,2437548,2437375]:p[4].slice(0,2).reverse();
+const wrap=document.createElement('div');wrap.className='spread';wrap.setAttribute('aria-label',p[0]);for(const id of ids){const im=new Image();im.draggable=false;im.alt=p[0];im.src=id+'.webp';wrap.append(im)}b.firstChild.replaceWith(wrap)}
+b.onclick=()=>{if(!block)openCase(j)};deck.append(b);return b});move(0)}
+function move(step){
+let n=list.length;i=(i+step+n)%n
+paint()
+label.innerHTML='<b>'+list[i][0]+' ↗</b><small>'+String(i+1).padStart(2,'0')+' / '+String(n).padStart(2,'0')+'　'+list[i][1]+'</small>'
+bar.style.display=mode?'none':'flex';for(let b of bar.children)b.disabled=n===1&&b!==label}
+function openCase(j){
+active=j;let [name,tag,desc,kind,pics,count]=list[j]
+q('#title').textContent=name
+let imgs=pics.map((x,k)=>'<button class="shot" data-k="'+k+'" aria-label="Открыть макет '+(k+1)+'"><img loading="lazy" src="'+x+'.webp" alt="'+name+' · '+(k+1)+'"></button>').join('')
+article.innerHTML=(desc?'<p>'+desc+'</p>':'')+'<div class="info"><span>'+tag+' · '+pics.length+' '+word(pics.length)+'</span><button id="go">Смотреть крупно ↗</button></div><section class="album '+kind+'">'+imgs+'</section>'+(list.length>1?'<button class=end>Дальше · '+list[(j+1)%list.length][0]+' →</button>':'')
+let link=document.createElement('a');link.className='cta';link.textContent='Обсудить похожий проект ↗';telegram(link,'Мне понравился проект «'+name+'». Хочу обсудить похожую задачу.');article.append(link)
+if(!modal.open)modal.showModal();modal.scrollTop=0
+}
+function word(n){return n%100>=11&&n%100<=14?'макетов':n%10===1?'макет':[2,3,4].includes(n%10)?'макета':'макетов'}
+let current=0,touch
+const sheet=q('#sheet'),large=sheet.querySelector('img')
+function view(k){
+ const [name,,,kind,pics]=list[active];current=(k+pics.length)%pics.length
+ large.classList.remove('zoom');large.src=pics[current]+'.webp';large.alt=name+' · '+(current+1)
+ q('#projectName').textContent=name;q('#position').textContent=(current+1)+' / '+pics.length
+ q('#prev').disabled=q('#next').disabled=pics.length===1
+ if(!viewer.open)viewer.showModal()
+ sheet.scrollTo(0,0)
+}
+article.onclick=e=>{let b=e.target.closest('button');if(!b)return;if(b.matches('.shot'))view(+b.dataset.k);if(b.id==='go')view(0);if(b.matches('.end'))openCase((active+1)%list.length)}
+q('#prev').onclick=()=>view(current-1);q('#next').onclick=()=>view(current+1);q('#exitView').onclick=()=>viewer.close()
+large.onclick=()=>large.classList.toggle('zoom')
+window.addEventListener('keydown',e=>{if(viewer.open&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();view(current+(e.key==='ArrowRight'?1:-1))}})
+sheet.ontouchstart=e=>touch=e.touches.length===1?e.touches[0]:null
+sheet.ontouchend=e=>{if(!touch||large.classList.contains('zoom'))return;let dx=touch.clientX-e.changedTouches[0].clientX,dy=touch.clientY-e.changedTouches[0].clientY;if(Math.abs(dx)>45&&Math.abs(dx)>1.5*Math.abs(dy))view(current+Math.sign(dx));touch=null}
+q('dialog button').onclick=()=>modal.close()
+label.onclick=()=>openCase(i);filter.onchange=render
+grid.onclick=fan.onclick=e=>{mode=e.currentTarget===grid;deck.classList.toggle('grid',mode);grid.classList.toggle('on',mode);fan.classList.toggle('on',!mode);move(0)}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)')
+let drag=null, wheel=0, lastWheel=0, lastStep=0
+function paint(delta=0){
+ const n=list.length
+ cards.forEach((b,j)=>{
+ let d=(j-i+n)%n;if(d>n/2)d-=n
+ d+=delta
+ b.style.setProperty('--d',Math.max(-3,Math.min(3,d)))
+ b.style.setProperty('--a',Math.min(3,Math.abs(d)))
+ b.style.zIndex=mode?'':String(50-Math.round(Math.abs(d)*10))
+ b.style.visibility=mode||Math.abs(d)<=2.65?'visible':'hidden'
+ b.tabIndex=mode||j===i?0:-1
+ })
+}
+deck.onpointerdown=e=>{
+ if(mode||e.button!==0||!e.isPrimary||list.length<2)return
+ block=false;drag={x:e.clientX,y:e.clientY,id:e.pointerId,dx:0}
+}
+deck.onpointermove=e=>{
+ if(!drag||drag.id!==e.pointerId)return
+ let dx=e.clientX-drag.x,dy=e.clientY-drag.y
+ if(!block){
+ if(Math.max(Math.abs(dx),Math.abs(dy))<7)return
+ if(Math.abs(dy)>Math.abs(dx)){drag=null;return}
+ block=true;deck.setPointerCapture(e.pointerId);deck.classList.add('dragging')
+ }
+ drag.dx=dx
+ if(!reduce.matches)paint(Math.max(-1,Math.min(1,dx/(cards[i].offsetWidth*.72))))
+}
+function release(e){
+ if(!drag||drag.id!==e.pointerId)return
+ const dx=drag.dx;drag=null
+ if(!block)return
+ deck.classList.remove('dragging')
+ move(e.type==='pointerup'&&Math.abs(dx)>Math.min(65,innerWidth*.09)?-Math.sign(dx):0)
+ setTimeout(()=>block=false,120)
+}
+window.addEventListener('pointerup',release)
+window.addEventListener('pointercancel',release)
+window.onkeydown=e=>{if(!modal.open&&!mode&&e.target!==filter&&['ArrowLeft','ArrowRight'].includes(e.key))move(e.key==='ArrowLeft'?-1:1)}
+deck.addEventListener('wheel',e=>{
+ if(mode||e.ctrlKey||list.length<2||Math.abs(e.deltaX)<=Math.abs(e.deltaY))return
+ e.preventDefault()
+ let now=performance.now();if(now-lastWheel>150)wheel=0;lastWheel=now
+ wheel+=e.deltaX
+ if(Math.abs(wheel)>36&&now-lastStep>440){move(Math.sign(wheel));wheel=0;lastStep=now}
+},{passive:false})
+let previous=scrollY,travel=0,changed=0
+window.addEventListener('scroll',()=>{
+ let dy=scrollY-previous;previous=scrollY
+ const r=deck.getBoundingClientRect()
+ if(mode||modal.open||drag||reduce.matches||list.length<2||r.top>innerHeight*.72||r.bottom<innerHeight*.28||Math.abs(dy)>innerHeight*.55){travel=0;return}
+ if(dy*travel<0)travel=0
+ travel+=dy
+ if(Math.abs(travel)>=Math.min(155,innerHeight*.16)&&performance.now()-changed>430){move(Math.sign(travel));travel=0;changed=performance.now()}
+},{passive:true})
+render()
+function telegram(a,msg){a.href='https://t.me/ssaykee?text='+encodeURIComponent('Привет, Саид! '+msg);a.target='_blank';a.rel='noopener'}
+document.querySelectorAll('[data-msg]').forEach(a=>telegram(a,a.dataset.msg))
+</script></html>
